@@ -10,7 +10,7 @@
 
 ## Phase 2 — Owner iteration
 - [x] Real about-me text (new-grad SWE/ML framing, from resume)
-- [x] Real timeline: 3 roles (RA×2, CodeGen intern) + BSc + A-Levels
+- [x] Real timeline: 4 roles (Dynamix AI & Compliance intern, RA×2, CodeGen intern) + BSc + A-Levels
 - [x] Real project descriptions (Blume, Jersey, Flight Delay, Amazons)
 - [x] LinkedIn wired, resume PDF download added, phone in contact
 - [x] Added recruiter stat strip; projects filter by area (AI&ML/Data/Software)
@@ -53,3 +53,4 @@
 - 2026-11-06: Sign App card now links the public repo (https://github.com/aakash-tir/sign-app-public, MIT, a redacted mirror that keeps the full history) in place of the "Private" note. Also corrected its stack: the app uses a JSON-weights MLP + ONNX Runtime Web, never TensorFlow.js.
 - 2026-11-17: Location updated from Kelowna, BC to Toronto, ON (About intro, quick-facts card, Contact).
 - 2026-11-17: Projects refreshed toward apps used daily: removed the Sinhala Learning App (stale); added Nova, Skillbook, Movie Tracker and Double A PDFs. All four are private repos and their cards carry no links (no repo URL, no live-app URL).
+- 2026-12-03: Added AI & Compliance Intern at Dynamix Media Consultants, LLC (Jan 2026 — Present, remote) as the first Experience timeline entry.
