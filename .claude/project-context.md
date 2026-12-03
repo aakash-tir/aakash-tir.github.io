@@ -57,4 +57,4 @@ Source of truth is `js/data/certifications.js` (`CERTIFICATIONS`); this list mir
 All DataCamp entries link to their statement-of-accomplishment verify pages.
 
 ### Content status
-All sections now hold real, owner-approved content — no `<!-- TEMP -->` placeholders remain (enforced by the publish-readiness check). About-me, timeline (3 roles + BSc + A-Levels), project descriptions, and contact (email, phone, LinkedIn, résumé PDF) are all final.
+All sections now hold real, owner-approved content — no `<!-- TEMP -->` placeholders remain (enforced by the publish-readiness check). About-me, timeline (4 roles + BSc + A-Levels), project descriptions, and contact (email, phone, LinkedIn, résumé PDF) are all final.
